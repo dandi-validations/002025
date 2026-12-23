@@ -1,0 +1,60 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-23 14:26:51,783 [    INFO] Validating 28 files
+2026-12-23 14:27:01,624 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:27:01,647 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:27:02,384 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:27:02,387 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:27:02,494 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:27:03,080 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:27:03,144 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:27:03,191 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:27:03,414 [    INFO] [1/28] sub-Gradient-20-30-24022305-nac-polyic/sub-Gradient-20-30-24022305-nac-polyic_ses-20240223T153400_behavior.nwb: 2 issues
+2026-12-23 14:27:03,415 [    INFO] [2/28] sub-Gradient-20-30-24031303-nac-polyic/sub-Gradient-20-30-24031303-nac-polyic_ses-20240313T121400_behavior.nwb: 2 issues
+2026-12-23 14:27:03,871 [    INFO] [3/28] sub-Gradient-20-30-24022301-nac-polyic/sub-Gradient-20-30-24022301-nac-polyic_ses-20240223T104600_behavior.nwb: 2 issues
+2026-12-23 14:27:04,157 [    INFO] [4/28] sub-Gradient-20-30-24031306REALL-nac-pbs/sub-Gradient-20-30-24031306REALL-nac-pbs_ses-20240313T141200_behavior.nwb: 2 issues
+2026-12-23 14:27:04,209 [    INFO] [5/28] sub-Gradient-20-30-24030602REALLLLLL-nac-pbs/sub-Gradient-20-30-24030602REALLLLLL-nac-pbs_ses-20240306T122000_behavior.nwb: 2 issues
+2026-12-23 14:27:04,602 [    INFO] [6/28] sub-Gradient-20-30-24031304-nac-pbs/sub-Gradient-20-30-24031304-nac-pbs_ses-20240313T124800_behavior.nwb: 2 issues
+2026-12-23 14:27:04,840 [    INFO] [7/28] sub-Gradient-20-30-24030601REALLLL-nac-polyic/sub-Gradient-20-30-24030601REALLLL-nac-polyic_ses-20240306T114000_behavior.nwb: 2 issues
+2026-12-23 14:27:04,938 [    INFO] [8/28] sub-Gradient-20-30-24022304REALLLL-nac-pbs/sub-Gradient-20-30-24022304REALLLL-nac-pbs_ses-20240223T132000_behavior.nwb: 2 issues
+2026-12-23 14:27:06,936 [    INFO] [9/28] sub-Gradient-20-30-24030605-nac-polyic/sub-Gradient-20-30-24030605-nac-polyic_ses-20240306T141200_behavior.nwb: 2 issues
+2026-12-23 14:27:06,977 [    INFO] [10/28] sub-Gradient-20-30-240216-03-nac-polyic/sub-Gradient-20-30-240216-03-nac-polyic_ses-20240216T140500_behavior.nwb: 2 issues
+2026-12-23 14:27:07,231 [    INFO] [11/28] sub-Gradient-20-30-240216-01-nac-polyic/sub-Gradient-20-30-240216-01-nac-polyic_ses-20240216T125200_behavior.nwb: 2 issues
+2026-12-23 14:27:07,598 [    INFO] [12/28] sub-Gradient-20-30-24022302-nac-pbs/sub-Gradient-20-30-24022302-nac-pbs_ses-20240223T112500_behavior.nwb: 2 issues
+2026-12-23 14:27:07,769 [    INFO] [13/28] sub-Gradient-20-30-24032002REAL-nac-pbs/sub-Gradient-20-30-24032002REAL-nac-pbs_ses-20240320T114300_behavior.nwb: 2 issues
+2026-12-23 14:27:07,935 [    INFO] [14/28] sub-Gradient-20-30-240216-02-nac-pbs/sub-Gradient-20-30-240216-02-nac-pbs_ses-20240216T133100_behavior.nwb: 2 issues
+2026-12-23 14:27:08,330 [    INFO] [15/28] sub-Gradient-20-30-24032001-nac-polyic/sub-Gradient-20-30-24032001-nac-polyic_ses-20240320T110400_behavior.nwb: 2 issues
+2026-12-23 14:27:08,825 [    INFO] [16/28] sub-Gradient-20-30-24032003-nac-polyic/sub-Gradient-20-30-24032003-nac-polyic_ses-20240320T121800_behavior.nwb: 2 issues
+2026-12-23 14:27:10,546 [    INFO] [17/28] sub-Gradient-20-30-24031302REAL-nac-pbs/sub-Gradient-20-30-24031302REAL-nac-pbs_ses-20240313T113500_behavior.nwb: 2 issues
+2026-12-23 14:27:10,571 [    INFO] [18/28] sub-Gradient-20-30-24030606-nac-pbs/sub-Gradient-20-30-24030606-nac-pbs_ses-20240306T150900_behavior.nwb: 2 issues
+2026-12-23 14:27:10,736 [    INFO] [19/28] sub-Gradient-20-30-24031305-nac-polyic/sub-Gradient-20-30-24031305-nac-polyic_ses-20240313T132300_behavior.nwb: 2 issues
+2026-12-23 14:27:10,955 [    INFO] [20/28] sub-Gradient-20-30-24031301-nac-polyic/sub-Gradient-20-30-24031301-nac-polyic_ses-20240313T104900_behavior.nwb: 2 issues
+2026-12-23 14:27:11,566 [    INFO] [21/28] sub-Gradient-20-30-24030604REAL-nac-pbs/sub-Gradient-20-30-24030604REAL-nac-pbs_ses-20240306T133100_behavior.nwb: 2 issues
+2026-12-23 14:27:11,603 [    INFO] [22/28] sub-Gradient-20-30-24022306REALL-nac-pbs/sub-Gradient-20-30-24022306REALL-nac-pbs_ses-20240223T161900_behavior.nwb: 2 issues
+2026-12-23 14:27:11,809 [    INFO] [23/28] sub-Gradient-20-30-24022303REAL-nac-polyic/sub-Gradient-20-30-24022303REAL-nac-polyic_ses-20240223T120300_behavior.nwb: 2 issues
+2026-12-23 14:27:12,408 [    INFO] [24/28] sub-Gradient-20-30-240216-06-nac-pbs/sub-Gradient-20-30-240216-06-nac-pbs_ses-20240216T161100_behavior.nwb: 2 issues
+2026-12-23 14:27:13,891 [    INFO] [25/28] sub-Gradient-20-30-240216-04REALL-nac-pbs/sub-Gradient-20-30-240216-04REALL-nac-pbs_ses-20240216T150000_behavior.nwb: 2 issues
+2026-12-23 14:27:14,150 [    INFO] [26/28] sub-Gradient-20-30-24030603-nac-polyic/sub-Gradient-20-30-24030603-nac-polyic_ses-20240306T125200_behavior.nwb: 2 issues
+2026-12-23 14:27:14,175 [    INFO] [27/28] sub-Gradient-20-30-24032004-nac-pbs/sub-Gradient-20-30-24032004-nac-pbs_ses-20240320T125300_behavior.nwb: 2 issues
+2026-12-23 14:27:14,268 [    INFO] [28/28] sub-Gradient-20-30-240216-05-nac-polyic/sub-Gradient-20-30-240216-05-nac-polyic_ses-20240216T153500_behavior.nwb: 2 issues
+2026-12-23 14:27:15,501 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 84
+By severity:
+  WARNING: 56
+  INFO: 28
+By validator:
+  nwbinspector: 56
+  dandi: 28
+By standard:
+  N/A: 56
+  DANDI-LAYOUT: 28
+2026-12-23 14:27:15,501 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.26.49Z-3844.log
+2026-12-23 14:27:16,164 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.27.16Z-11713.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
